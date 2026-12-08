@@ -1,34 +1,43 @@
-# Sharan Preetham
+![Follow it back. Sharan Preetham, AI and ML engineering. Amber light passes through three glass plates onto graph paper.](docs/follow-it-back.jpg)
 
-![Sharan Preetham: Understanding models. Building useful systems.](docs/banner.svg)
+## Hi, I’m Sharan.
 
-Computer Science student at **Neil Gogte Institute of Technology, Hyderabad**. I build AI tools and investigate how models work, from scalar backpropagation to source-grounded code retrieval and volumetric computer vision.
+I study computer science at Neil Gogte Institute of Technology in Hyderabad. My projects usually begin with a small question: *which line of code supports this answer, where did that gradient come from, or what exactly did this score measure?*
 
-**Seeking AI/ML internships, including remote opportunities.** My interests span applied ML engineering, research engineering and computational biology.
+I’m looking for **AI/ML engineering and research engineering internships**, including remote roles.
 
-## Start here
+**[Start with RepoLens](https://github.com/Sharanpreetham/repolens)** · **[Browse the projects](#open-the-model)**
 
-| Project | What you can inspect | Evidence |
-| --- | --- | --- |
-| [RepoLens](https://github.com/Sharanpreetham/repolens) | A VS Code tool for finding Python source, inspecting citations, and refreshing evidence after edits | Interactive engine replay, tests, and a documented retrieval evaluation |
-| [BraTS 3D segmentation](https://github.com/Sharanpreetham/BraTS-3D-Tumor-Segmentation) | Four-channel MRI patches, a 3D U-Net, checkpoint and prediction gallery | Explicit evaluation protocol and limitations; historical Dice is in-sample |
-| [Nothing to Network](https://github.com/Sharanpreetham/nothing-to-network) | A scalar autograd engine and MLP in plain Python | Finite-difference gradient checks and a runnable toy training example |
-| [Nano BPE](https://github.com/Sharanpreetham/Nano-BPE-Tokenizer) | UTF-8 tokenization, learned merges, encoding and decoding | Interactive merge explorer and Unicode round-trip tests |
+## Follow the answer
 
-## ML from first principles
+**RepoLens** is a VS Code extension for finding your way through unfamiliar Python code. Its replay starts with a question about shipping, takes you to the line that answers it, then changes that line. Watch what happens to the citation when the file is saved.
 
-These learning projects form one connected progression. They follow established educational work, with source attribution and limitations in each repository.
+[![RepoLens. A saved change moves a shipping threshold from 50.00 to 60.00.](docs/repolens-cover.png)](https://github.com/Sharanpreetham/repolens)
 
-| Idea | Repository |
-| --- | --- |
-| Count-based and neural next-character models | [Character Bigrams](https://github.com/Sharanpreetham/Bigram-Language-Model) |
-| Context windows, embeddings and batch normalization | [Beyond the Bigram](https://github.com/Sharanpreetham/more-makemore) |
-| Derive and check the backward pass | [Backprop, by Hand](https://github.com/Sharanpreetham/Scratch-Grad-LM) |
-| Group context hierarchically | [WaveNet-inspired character model](https://github.com/Sharanpreetham/Wave-Net) |
-| Token and position embeddings before self-attention | [TinyGPT Foundations](https://github.com/Sharanpreetham/TinyGPT-Foundations) |
+[Read the case study](https://github.com/Sharanpreetham/repolens/blob/main/docs/case-study.md) · [Download the interactive replay](https://github.com/Sharanpreetham/repolens/blob/main/docs/walkthrough.html) · [Inspect the retrieval evaluation](https://github.com/Sharanpreetham/repolens/blob/main/docs/evaluation.md)
 
-## Tools I use
+<details>
+<summary>Try asking one more question</summary>
 
-**Python · PyTorch · NumPy · TypeScript · VS Code extension API · Git**
+In the replay, choose the question about warehouse refrigeration. This sample repository has no supporting source. Watch how the interface handles that missing evidence.
 
-My project notes explain the problem, implementation choices, how to run the work, and what each result does and does not establish.
+</details>
+
+## Open the model
+
+- **[Nothing to Network](https://github.com/Sharanpreetham/nothing-to-network)** builds a scalar autograd engine in plain Python. Follow the same variable down two paths and check where its gradients add up.
+- **[Nano BPE](https://github.com/Sharanpreetham/Nano-BPE-Tokenizer)** follows text from UTF‑8 bytes through learned merges and back to the original string. Try a word with accents in the merge explorer.
+- **[Character Bigrams](https://github.com/Sharanpreetham/Bigram-Language-Model)** starts with a transition table. Follow the learning trail through [wider context](https://github.com/Sharanpreetham/more-makemore), [manual backprop](https://github.com/Sharanpreetham/Scratch-Grad-LM), [hierarchical grouping](https://github.com/Sharanpreetham/Wave-Net) and [position embeddings](https://github.com/Sharanpreetham/TinyGPT-Foundations).
+
+## Check the evidence
+
+**[BraTS 3D segmentation](https://github.com/Sharanpreetham/BraTS-3D-Tumor-Segmentation)** brings four MRI channels into a 3D U-Net. Compare the saved predictions with their reference masks, then read how patch sampling shaped the reported result. The historical Dice score measures retained patches from the training cohort.
+
+<details>
+<summary>Lift the corner of the graph paper</summary>
+
+Two of the three marks in the cover illustration point to small experiments you can repeat. In RepoLens, change `50.00` to `60.00` and follow what happens to the citation. In Nano BPE, try `banana`, take one merge and decode the result. In BraTS, the last mark sends you to the scoring protocol. Look for the step that skips patches with fewer than 50 foreground voxels.
+
+[Follow the three traces](docs/field-note.md)
+
+</details>
