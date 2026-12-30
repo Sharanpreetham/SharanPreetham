@@ -15,7 +15,7 @@ Computer science student at Neil Gogte Institute of Technology, Osmania Universi
 
 A VS Code extension that answers questions about Python code and links each answer to its source lines. It flags a citation when the code under it changes. Runs locally.
 
-[Live walkthrough](https://sharanpreetham.github.io/repolens/) · [Download](https://github.com/Sharanpreetham/repolens/releases/tag/v0.1.1) · [Evaluation](https://github.com/Sharanpreetham/repolens/blob/main/docs/evaluation.md)
+[Live walkthrough](https://sharanpreetham.github.io/repolens/) · [Download](https://github.com/Sharanpreetham/repolens/releases/latest) · [Evaluation](https://github.com/Sharanpreetham/repolens/blob/main/docs/evaluation.md)
 
 ### [Nothing to Network](https://github.com/Sharanpreetham/nothing-to-network)
 
