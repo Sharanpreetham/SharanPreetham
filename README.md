@@ -17,10 +17,6 @@ A VS Code extension that answers questions about Python code and links each answ
 
 [Live walkthrough](https://sharanpreetham.github.io/repolens/) · [Download](https://github.com/Sharanpreetham/repolens/releases/tag/v0.1.1) · [Evaluation](https://github.com/Sharanpreetham/repolens/blob/main/docs/evaluation.md)
 
-### [BraTS 3D segmentation](https://github.com/Sharanpreetham/BraTS-3D-Tumor-Segmentation)
-
-A 3D U-Net for brain tumour segmentation from four MRI sequences, in PyTorch.
-
 ### [Nothing to Network](https://github.com/Sharanpreetham/nothing-to-network)
 
 Reverse-mode automatic differentiation and a small neural network in plain Python, with gradients checked against finite differences.
