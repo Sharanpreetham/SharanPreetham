@@ -21,12 +21,13 @@ A VS Code extension that answers questions about Python code and links each answ
 
 Reverse-mode automatic differentiation and a small neural network in plain Python, with gradients checked against finite differences.
 
-<details>
-<summary>Learning notebooks: language models from the ground up</summary>
+### [Zero to Hero](https://github.com/Sharanpreetham/zero-to-hero)
 
-Worked through while following Andrej Karpathy's Zero to Hero course: [character bigrams](https://github.com/Sharanpreetham/Bigram-Language-Model), [an MLP with wider context](https://github.com/Sharanpreetham/more-makemore), [backpropagation by hand](https://github.com/Sharanpreetham/Scratch-Grad-LM), [hierarchical context](https://github.com/Sharanpreetham/Wave-Net), [position embeddings](https://github.com/Sharanpreetham/TinyGPT-Foundations) and [a BPE tokenizer](https://github.com/Sharanpreetham/Nano-BPE-Tokenizer).
+Five character-level language models in PyTorch, from bigram counts to position embeddings, worked through while following Andrej Karpathy's course. [Try the explorers](https://sharanpreetham.github.io/zero-to-hero/).
 
-</details>
+### [Nano BPE Tokenizer](https://github.com/Sharanpreetham/Nano-BPE-Tokenizer)
+
+A byte pair encoding tokenizer in plain Python. [Try the explorer](https://sharanpreetham.github.io/Nano-BPE-Tokenizer/).
 
 ## Tools
 
